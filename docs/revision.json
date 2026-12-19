@@ -1,0 +1,111 @@
+{
+  "bundle": {
+    "domain": "VeriMeter/revisions/1",
+    "network": "stellar:testnet",
+    "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+    "proofs": [
+      {
+        "endpoint": "/v1/macro/vintage",
+        "params": {
+          "region": "CN",
+          "year": "2024",
+          "release": "preliminary"
+        },
+        "payee": "GDSFQP37YN46GY7I3RKFZHBJWV5X3CR3VHAPVVN4CC5S6OGD75VVQR73",
+        "price_usdc": "0.04",
+        "commitment": "sha256:02c15465003698c25b5d0bfd7b305a967e9f99336b340236551e26724a929c9c",
+        "quote_sig": "fX1mkckszLctKTp1xELL0ACD9o1SQRFevLBcU5c/Vg2X7RAL05J+wVKAaSFXnYxzg16lUXDnE8ZJSVc4eL1SCQ==",
+        "tx_hash": "c45298d3e1d2ba23813b06261d9278da8f46d87cafa1ebca5b646ae7f627a55d",
+        "payer": "GATY4KE3ZHJW3WS67EMX4U2DWA3AGBYT575J7O353YPTBCLD6UJV6UI4",
+        "salt": "sha256:3755b1857a89a780c650983af1df5cd0f81752d23ed91a3dab6d14abb6cf9ff5",
+        "signature": "K7OqGDYwib110Lz2pRq6mNklq6DLIpU50UJ9eTrFrxqMN7a9tALAluctZQrCUgdYNVmVJHQ1PANHYFKBRNurDQ==",
+        "envelope": {
+          "data": {
+            "region": "CN",
+            "year": "2024",
+            "release": "preliminary",
+            "value": "1349084",
+            "unit": "100 million CNY",
+            "real_yoy_pct": "5.0"
+          },
+          "provenance": {
+            "source_name": "NBS China · Preliminary GDP",
+            "source_url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250118_1958363.html",
+            "as_of": "2025-01-18T09:30:00+08:00",
+            "method": "Table 1, annual columns. Current-price GDP and constant-price annual growth, preliminary estimate.",
+            "sample": false,
+            "data_hash": "sha256:734401c261820b293f63195259921c14ca74b58e953efd15bdd1068dad65b93d"
+          },
+          "receipt": {
+            "price_usdc": "0.04",
+            "endpoint": "/v1/macro/vintage",
+            "settlement": "x402-stellar-testnet"
+          }
+        }
+      },
+      {
+        "endpoint": "/v1/macro/vintage",
+        "params": {
+          "region": "CN",
+          "year": "2024",
+          "release": "final"
+        },
+        "payee": "GDSFQP37YN46GY7I3RKFZHBJWV5X3CR3VHAPVVN4CC5S6OGD75VVQR73",
+        "price_usdc": "0.04",
+        "commitment": "sha256:4b51c975efc7fd3fb0732ba77df643b4f1f2fb247165ded087f9f23766a92dce",
+        "quote_sig": "HL9z7Y6/+M8yXqAWMUPtadwsaMxMCQGhMPQe/NP/H4cJpxE/C6nptCiwNzIJ/CSroUBFf1nMeAW84cIa7NAFBQ==",
+        "tx_hash": "2846e8e627295ffb51fb08ea1926d5e8f0481e2e89bf978a4185203567b80b7c",
+        "payer": "GATY4KE3ZHJW3WS67EMX4U2DWA3AGBYT575J7O353YPTBCLD6UJV6UI4",
+        "salt": "sha256:b5de52aa2e6e11b4ee1af776e539686079fc501e4756f77f7cc82b673f2b822e",
+        "signature": "YkoWVlNzX5CtMJH21dqnirZGh3elQxbMXtrroTJ4F4htsucd8qjhaqRxzr1RanSzrAsMlKKnpdPb6MNSQA8ZAw==",
+        "envelope": {
+          "data": {
+            "region": "CN",
+            "year": "2024",
+            "release": "final",
+            "value": "1348066",
+            "unit": "100 million CNY",
+            "real_yoy_pct": "5.0"
+          },
+          "provenance": {
+            "source_name": "NBS China · Final GDP",
+            "source_url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962144.html",
+            "as_of": "2025-12-26T09:30:00+08:00",
+            "method": "Annual final verification. Current-price GDP and constant-price annual growth for the same reference year.",
+            "sample": false,
+            "data_hash": "sha256:6fc698082e93ba8f020646c0135cac56903e8f73cbec6106c53f08db6630c7fd"
+          },
+          "receipt": {
+            "price_usdc": "0.04",
+            "endpoint": "/v1/macro/vintage",
+            "settlement": "x402-stellar-testnet"
+          }
+        }
+      }
+    ]
+  },
+  "memo": "sha256:ee344e260119f0b631f1397ff3f739b6d8dad6eb8fc1ac89f880ef8e333300a6",
+  "transfers": [
+    {
+      "hash": "c45298d3e1d2ba23813b06261d9278da8f46d87cafa1ebca5b646ae7f627a55d",
+      "ledger": 6332048,
+      "successful": true,
+      "created_at": "2026-12-19T12:38:15Z",
+      "envelope_xdr": "AAAABQAAAAC65dM8sBr2+rP+DTVqUWZN/2lOqpNz2Q7iu/oEEnaKxgAAAAAAAEImAAAAAgAAAAC8KVw14L0V7OQc7d+q+LyldQLKNgZHSBO7N3aq8o6rHAAAQcIAFaxaAABkmAAAAAEAAAAAAAAAAAAAAABrJntpAAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABUEXNXsBymnaP1a0CUFhS308Cjc6DDlrFIgm6SEg7LwEAAAAIdHJhbnNmZXIAAAADAAAAEgAAAAAAAAAAJ44om8nTbdpe+Rl+U0OwNgMHE+/6n7t93h8wiWP1E18AAAASAAAAAAAAAADkWD9/w3njY+jcVFycKbV7fYo7qcD61bwQuy84w/9rWAAAAAoAAAAAAAAAAAAAAAAABhqAAAAAAQAAAAIAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfZKiBAZASbUIAYJ6wAAAAEAAAAAEAAAABAAAAEQAAAAEAAAACAAAADwAAAApwdWJsaWNfa2V5AAAAAAANAAAAICeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAADwAAAAlzaWduYXR1cmUAAAAAAAANAAAAQN/uK5NRkWLP5IQBzCtu1UMA0wNWzG+CyTkdVc9eNVjhOsGKrKvjQSMCPr7NBhwRVQN0BtTSb43lRcVNeQ4veAYAAAAAAAAAAVBFzV7Acpp2j9WtAlBYUt9PAo3Ogw5axSIJukhIOy8BAAAACHRyYW5zZmVyAAAAAwAAABIAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAAEgAAAAAAAAAA5Fg/f8N542Po3FRcnCm1e32KO6nA+tW8ELsvOMP/a1gAAAAKAAAAAAAAAAAAAAAAAAYagAAAAAAAAAABAAAAAAAAAAIAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAABgAAAAFQRc1ewHKado/VrQJQWFLfTwKNzoMOWsUiCbpISDsvAQAAABQAAAABAAAAAwAAAAEAAAAAJ44om8nTbdpe+Rl+U0OwNgMHE+/6n7t93h8wiWP1E18AAAABVVNEQwAAAABCPn0F8uyvv+wZKyFaPxvpau242OcCVKvjQT4CB95WsgAAAAEAAAAA5Fg/f8N542Po3FRcnCm1e32KO6nA+tW8ELsvOMP/a1gAAAABVVNEQwAAAABCPn0F8uyvv+wZKyFaPxvpau242OcCVKvjQT4CB95WsgAAAAYAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAAFWSogQGQEm1CAAAAAAAQccEAAAF4AAABNAAAAAAAAEFeAAAAAfKOqxwAAABAMs2wIZOrjs+W9Nn4haUOrqutaZ61dt6zudB5rBKy7bk6lWDe66lVwNrKsz/6vXkLFAwtcilkP62WBIzkAzvVBAAAAAAAAAABEnaKxgAAAECz05VhTk1V0skXtTDL1tAaAyfzrRhvjcGDeGMMrxUO+zHQjnaYdsyqLTxc1p3Qgrc5MsPq7JkGWfBhf/xdKQQN"
+    },
+    {
+      "hash": "2846e8e627295ffb51fb08ea1926d5e8f0481e2e89bf978a4185203567b80b7c",
+      "ledger": 6332051,
+      "successful": true,
+      "created_at": "2026-12-19T12:38:30Z",
+      "envelope_xdr": "AAAABQAAAAC65dM8sBr2+rP+DTVqUWZN/2lOqpNz2Q7iu/oEEnaKxgAAAAAAAEImAAAAAgAAAAC8KVw14L0V7OQc7d+q+LyldQLKNgZHSBO7N3aq8o6rHAAAQcIAFaxaAABkmQAAAAEAAAAAAAAAAAAAAABrJnt5AAAAAAAAAAEAAAAAAAAAGAAAAAAAAAABUEXNXsBymnaP1a0CUFhS308Cjc6DDlrFIgm6SEg7LwEAAAAIdHJhbnNmZXIAAAADAAAAEgAAAAAAAAAAJ44om8nTbdpe+Rl+U0OwNgMHE+/6n7t93h8wiWP1E18AAAASAAAAAAAAAADkWD9/w3njY+jcVFycKbV7fYo7qcD61bwQuy84w/9rWAAAAAoAAAAAAAAAAAAAAAAABhqAAAAAAQAAAAIAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfWTyelNF9QtsAYJ61AAAAEAAAAAEAAAABAAAAEQAAAAEAAAACAAAADwAAAApwdWJsaWNfa2V5AAAAAAANAAAAICeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAADwAAAAlzaWduYXR1cmUAAAAAAAANAAAAQAKXF8uH72+OEiFxomcCaqZFcXoli3jdFZNpnvTcUDwJg2ufn0NMFU+gfmCOz9hFgi+JSjq5wqthD/yR9/8dkwMAAAAAAAAAAVBFzV7Acpp2j9WtAlBYUt9PAo3Ogw5axSIJukhIOy8BAAAACHRyYW5zZmVyAAAAAwAAABIAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAAEgAAAAAAAAAA5Fg/f8N542Po3FRcnCm1e32KO6nA+tW8ELsvOMP/a1gAAAAKAAAAAAAAAAAAAAAAAAYagAAAAAAAAAABAAAAAAAAAAIAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAABgAAAAFQRc1ewHKado/VrQJQWFLfTwKNzoMOWsUiCbpISDsvAQAAABQAAAABAAAAAwAAAAEAAAAAJ44om8nTbdpe+Rl+U0OwNgMHE+/6n7t93h8wiWP1E18AAAABVVNEQwAAAABCPn0F8uyvv+wZKyFaPxvpau242OcCVKvjQT4CB95WsgAAAAEAAAAA5Fg/f8N542Po3FRcnCm1e32KO6nA+tW8ELsvOMP/a1gAAAABVVNEQwAAAABCPn0F8uyvv+wZKyFaPxvpau242OcCVKvjQT4CB95WsgAAAAYAAAAAAAAAACeOKJvJ023aXvkZflNDsDYDBxPv+p+7fd4fMIlj9RNfAAAAFVk8npTRfULbAAAAAAAQccEAAAF4AAABNAAAAAAAAEFeAAAAAfKOqxwAAABAwFy0j73LTxEhZ1fuslazQMO3m2sHT7TIm9jn0x4LPeL9UtRadZvlIEUZ//OSCr5mo1gq8pPN1QDeY+2OoJDRAwAAAAAAAAABEnaKxgAAAEAbQlBjdKTpMzsMVRr0IEmCzGRsrjIQA2/rzq9ytk842biHARNi9F4gU1lNzGC/nBrzqJ4sIv4+n6peN+yPNhgK"
+    }
+  ],
+  "anchor": {
+    "hash": "cc7af59209fea9c8c2c23e01d3ffb499f8e4bbf2ff8b23c99f9c3b26e73f9484",
+    "ledger": 6332063,
+    "successful": true,
+    "created_at": "2026-12-19T12:39:30Z",
+    "envelope_xdr": "AAAAAgAAAADkWD9/w3njY+jcVFycKbV7fYo7qcD61bwQuy84w/9rWAAAJxAAYJ6DAAAAAgAAAAEAAAAAAAAAAAAAAABrJnuxAAAAA+40TiYBGfC2MfE5f/P3ObbY2tbrj8GsifiA744zMwCmAAAAAQAAAAAAAAAKAAAAFXZlcmltZXRlcjpyZXZpc2lvbjp2MQAAAAAAAAEAAAAg7jROJgEZ8LYx8Tl/8/c5ttja1uuPwayJ+IDvjjMzAKYAAAAAAAAAAcP/a1gAAABAqRwPL3JsKhnbDyqNuFgPgp+3SVFC6NXF3mltonI5cKl67BHv4vQVjObmV7YqtsaSPljytscfL/qpfPSu/yAMBQ=="
+  }
+}
