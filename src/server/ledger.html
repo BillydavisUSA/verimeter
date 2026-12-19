@@ -1,0 +1,1451 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Receipt ledger · VeriMeter</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f14;
+      --panel: #11161e;
+      --line: #252d39;
+      --sub: #9daabd;
+      --text: #eff2f8;
+      --accent: #a7a7ff;
+      --green: #50d692;
+      --red: #ff827d;
+      --mono:
+        ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font:
+        14px/1.5 Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+    }
+    main,
+    .bar {
+      width: min(1200px, 94%);
+      margin: auto;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+    }
+    .bar,
+    .row,
+    .brand,
+    .tools,
+    .state,
+    .tabs,
+    .title,
+    .pair {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .bar {
+      height: 65px;
+      gap: 20px;
+    }
+    .brand {
+      font-size: 19px;
+      letter-spacing: -0.65px;
+      font-weight: 680;
+      gap: 9px;
+    }
+    .mono,
+    code,
+    time,
+    .num,
+    .badge,
+    .money {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+    .badge {
+      font-size: 12px;
+      background: #1c1d35;
+      color: #b9baff;
+      border: 1px solid #34365c;
+      padding: 3px 9px;
+      border-radius: 5px;
+    }
+    .grow {
+      flex: 1;
+    }
+    .bar .money {
+      font-size: 13px;
+      border-left: 1px solid var(--line);
+      padding-left: 20px;
+    }
+    .good,
+    .money {
+      color: var(--green);
+    }
+    .bad {
+      color: var(--red);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    button,
+    .link,
+    input {
+      border: 1px solid #323c4c;
+      border-radius: 6px;
+      font: inherit;
+      font-size: 13px;
+      color: var(--text);
+      background: #171e28;
+      cursor: pointer;
+      padding: 8px 13px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+    }
+    button:hover,
+    .link:hover {
+      background: #202a38;
+      text-decoration: none;
+    }
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font-size: 30px;
+      letter-spacing: -1.2px;
+      font-weight: 620;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.15px;
+    }
+    .title {
+      margin: 34px auto 24px;
+      justify-content: space-between;
+    }
+    .title p {
+      margin-top: 3px;
+    }
+    p,
+    small,
+    .muted,
+    time {
+      color: var(--sub);
+    }
+    small,
+    time,
+    .state {
+      font-size: 12px;
+    }
+    .state {
+      gap: 7px;
+      white-space: nowrap;
+    }
+    .state:before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+    .card,
+    .panel {
+      border-radius: 8px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 25px;
+    }
+    .card {
+      padding: 17px 20px 16px;
+      min-width: 0;
+    }
+    .card .row {
+      justify-content: space-between;
+      font-size: 13px;
+      color: #b9c4d3;
+    }
+    .card svg {
+      color: #808ea6;
+    }
+    .num {
+      font-size: 28px;
+      letter-spacing: -1px;
+      line-height: 1.4;
+      margin: 9px 0 3px;
+    }
+    .num small {
+      letter-spacing: 0;
+      margin-left: 7px;
+      font-size: 13px;
+    }
+    .panel {
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+    .panel > .row {
+      padding: 14px 19px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+    .tabs {
+      gap: 3px;
+      background: #0d1118;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 3px;
+    }
+    .tabs button {
+      background: none;
+      border: none;
+      padding: 4px 12px;
+      color: var(--sub);
+      border-radius: 4px;
+    }
+    .tabs button[aria-pressed="true"] {
+      color: #eeeefc;
+      background: #2b3242;
+    }
+    .scroll {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      text-align: left;
+      white-space: nowrap;
+      border-spacing: 0;
+      font-size: 13px;
+    }
+    th,
+    td {
+      padding: 15px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    th {
+      font-weight: 500;
+      color: var(--sub);
+      font-size: 12px;
+      background: #0e131b;
+      padding-block: 10px;
+    }
+    th:first-child,
+    td:first-child {
+      padding-left: 20px;
+    }
+    td:nth-child(3),
+    th:nth-child(3) {
+      text-align: right;
+    }
+    tr:last-child td {
+      border-bottom: 0;
+    }
+    tbody tr {
+      cursor: pointer;
+    }
+    tbody tr:hover {
+      background: #181f2a;
+    }
+    tr.selected {
+      background: #1a1e30;
+    }
+    .selected td:first-child {
+      box-shadow: inset 3px 0 #8787ff;
+    }
+    time {
+      display: block;
+      font-size: 11px;
+      margin-top: 2px;
+    }
+    td button {
+      font: 13px var(--mono);
+      padding: 0;
+      border: none;
+      background: none;
+    }
+    .selected button {
+      color: #bebeff;
+    }
+    td .mono {
+      font-size: 12px;
+    }
+    .foot {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 0 0 32px;
+      color: var(--sub);
+      font-size: 12px;
+    }
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    .details > section {
+      padding: 21px;
+      min-width: 0;
+    }
+    .details > section + section {
+      border-left: 1px solid var(--line);
+    }
+    .kicker {
+      color: var(--sub);
+      font-size: 12px;
+      letter-spacing: 0.3px;
+    }
+    .measure {
+      font: 24px var(--mono);
+      margin: 12px 0;
+    }
+    .details p {
+      font-size: 13px;
+      margin: 9px 0;
+    }
+    .details code {
+      display: block;
+      overflow-wrap: anywhere;
+      font-size: 12px;
+      margin: 6px 0 12px;
+    }
+    details {
+      margin-top: 14px;
+    }
+    summary {
+      cursor: pointer;
+      color: var(--accent);
+      font-size: 13px;
+    }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      color: #c8d4ea;
+      font: 12px/1.55 var(--mono);
+    }
+    #check {
+      flex-wrap: wrap;
+      margin: 12px 0 4px;
+    }
+    #check input {
+      width: 134px;
+      font-family: var(--mono);
+      cursor: text;
+      background: #0b1017;
+    }
+    #check button {
+      background: #4e50ba;
+      border-color: #6466ca;
+    }
+    #check .reset {
+      background: none;
+      border-color: var(--line);
+    }
+    #chart {
+      width: 100%;
+      height: 78px;
+      margin-top: 8px;
+      display: block;
+    }
+    #empty {
+      padding: 32px;
+      text-align: center;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @media (max-width: 920px) {
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      .details {
+        grid-template-columns: 1fr;
+      }
+      .details > section + section {
+        border: 0;
+        border-top: 1px solid var(--line);
+      }
+      .bar {
+        gap: 11px;
+      }
+      .title {
+        flex-wrap: wrap;
+      }
+      .bar .money {
+        display: none;
+      }
+    }
+    @media (max-width: 600px) {
+      .title {
+        margin: 21px 0 17px;
+      }
+      h1 {
+        font-size: 26px;
+      }
+      .badge {
+        font-size: 10px;
+      }
+      .card {
+        padding: 13px;
+      }
+      .num {
+        font-size: 23px;
+      }
+      .num small {
+        font-size: 10px;
+      }
+      .card .row {
+        font-size: 12px;
+      }
+      .card small {
+        font-size: 11px;
+      }
+      .bar {
+        height: 56px;
+        font-size: 12px;
+      }
+      .card svg {
+        display: none;
+      }
+      .panel > .row {
+        padding: 12px;
+      }
+      .panel {
+        margin-bottom: 14px;
+      }
+      .tabs button {
+        padding: 5px 10px;
+      }
+      .bar .brand {
+        font-size: 17px;
+      }
+      .brand svg {
+        width: 24px;
+      }
+      .title p {
+        font-size: 13px;
+      }
+      .details > section {
+        padding: 15px;
+      }
+      .tools {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .cards {
+        margin-bottom: 16px;
+      }
+      td,
+      th {
+        padding: 12px 11px;
+      }
+      td:first-child,
+      th:first-child {
+        padding-left: 13px;
+      }
+      .scroll table {
+        font-size: 12px;
+      }
+      td button {
+        font-size: 12px;
+      }
+      td:nth-child(1),
+      th:nth-child(1) {
+        display: none;
+      }
+      td:nth-child(2) {
+        padding-left: 14px;
+      }
+      .selected td:nth-child(2) {
+        box-shadow: inset 3px 0 #8787ff;
+      }
+      .state {
+        font-size: 11px;
+      }
+    }
+    @media (max-width: 600px) {
+      .scroll table,
+      .scroll tbody {
+        display: block;
+      }
+      .scroll thead {
+        display: none;
+      }
+      .scroll tr {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        align-items: center;
+        gap: 6px 10px;
+        padding: 13px 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      .scroll td {
+        border: 0;
+        padding: 0 !important;
+        box-shadow: none !important;
+      }
+      .scroll .selected {
+        box-shadow: inset 3px 0 #8787ff;
+      }
+      .scroll td:nth-child(1) {
+        display: block;
+        grid-area: 2/1/3/3;
+        font-size: 10px;
+        color: var(--sub);
+      }
+      .scroll td:nth-child(1) time {
+        display: inline;
+        margin-left: 6px;
+        font-size: 10px;
+      }
+      .scroll td:nth-child(2) {
+        grid-area: 1/1;
+      }
+      .scroll td:nth-child(3) {
+        grid-area: 1/2;
+      }
+      .scroll td:nth-child(3):after {
+        content: " USDC";
+        font-size: 10px;
+      }
+      .scroll td:nth-child(4) {
+        grid-area: 2/3;
+        justify-self: end;
+      }
+      .scroll td:nth-child(5),
+      .scroll td:nth-child(6) {
+        display: none;
+      }
+      .scroll td:nth-child(7) {
+        grid-area: 1/3;
+        justify-self: end;
+      }
+      .scroll td .mono {
+        font-size: 10px;
+      }
+      #inspector .pair {
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      #inspector .pair code {
+        font-size: 12px;
+      }
+    }
+    @media (max-width: 370px) {
+      .scroll td:nth-child(3):after {
+        content: "";
+      }
+      .scroll td:nth-child(1) time {
+        display: none;
+      }
+      .num {
+        font-size: 20px;
+      }
+      .bar .badge {
+        display: none;
+      }
+    }
+    #mode {
+      width: fit-content;
+      margin: 21px 0;
+    }
+    #revision {
+      max-width: 100%;
+      margin-bottom: 38px;
+    }
+    #revision h1 {
+      font-size: clamp(26px, 3.6vw, 42px);
+      letter-spacing: -1.5px;
+      line-height: 1.15;
+      margin: 10px 0;
+    }
+    #revision .intro {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      justify-content: space-between;
+      margin: 29px 0 22px;
+      flex-wrap: wrap;
+    }
+    #revision .eyebrow {
+      color: var(--accent);
+      font: 12px var(--mono);
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    #revision .cost {
+      text-align: right;
+    }
+    #revision .cost b {
+      font: 23px var(--mono);
+      color: var(--green);
+    }
+    #moments {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    #moments button {
+      flex-direction: column;
+      align-items: start;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 17px 21px;
+      text-align: left;
+      gap: 5px;
+      min-width: 0;
+    }
+    #moments button[aria-pressed="true"],
+    #moments button:hover {
+      border-color: var(--accent);
+      background: #20233c;
+    }
+    #moments b {
+      font-size: 17px;
+    }
+    #moments span {
+      color: var(--sub);
+    }
+    .revgrid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    #revision .panel {
+      padding: 23px 25px;
+      min-width: 0;
+      margin: 0;
+    }
+    #revision .stat {
+      font: clamp(23px, 3.3vw, 38px) var(--mono);
+      letter-spacing: -1.5px;
+      margin: 16px 0 1px;
+    }
+    #revision .stat small {
+      letter-spacing: 0;
+      font-size: 16px;
+    }
+    #revLinks,
+    .revActions {
+      display: flex;
+      align-items: center;
+      gap: 10px 18px;
+      flex-wrap: wrap;
+      margin-top: 17px;
+      font-size: 13px;
+    }
+    #revision h2 {
+      margin-bottom: 7px;
+    }
+    #revRule {
+      margin-top: 12px;
+      display: block;
+      font-weight: 600;
+    }
+    #gate {
+      width: 100%;
+      padding: 0;
+      margin: 15px 0 4px;
+      accent-color: var(--accent);
+      display: block;
+    }
+    #revision .axis {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #revProof {
+      margin-top: 15px !important;
+    }
+    #revProof code {
+      display: block;
+      overflow-wrap: anywhere;
+      font-size: 12px;
+      margin: 7px 0;
+    }
+    #revProof .state {
+      white-space: normal;
+      font-size: 13px;
+    }
+    #revProof .axis {
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    #revision .foot {
+      margin: 16px 0;
+    }
+    #revDelta {
+      color: #ffc687;
+    }
+    @media (max-width: 760px) {
+      .revgrid {
+        grid-template-columns: 1fr;
+      }
+      #revision .cost {
+        text-align: left;
+      }
+      #revision .cost b {
+        font-size: 17px;
+      }
+      #moments {
+        gap: 6px;
+      }
+      #moments button {
+        padding: 12px 7px;
+      }
+      #moments b {
+        font-size: 13px;
+      }
+      #moments span,
+      #moments small {
+        font-size: 11px;
+      }
+      #revision .panel {
+        padding: 18px 15px;
+      }
+      #revision .intro {
+        margin: 20px 0 16px;
+        gap: 12px;
+      }
+      #revision .eyebrow {
+        font-size: 10px;
+      }
+    }
+  </style>
+  <header>
+    <div class="bar">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+          <path d="M1 5h7l8 16L24 5h7L18 30h-4Z" fill="#9595ff" />
+          <path d="M12 5h8l-4 9Z" fill="#d5d5ff" /></svg
+        >VeriMeter
+      </div>
+      <span class="badge">stellar:testnet</span><span class="grow"></span
+      ><a href="/catalog" target="_blank" rel="noopener">API catalog ↗</a
+      ><span class="money" id="top"></span>
+    </div>
+  </header>
+  <main>
+    <nav id="mode" class="tabs" hidden aria-label="Recorded demos">
+      <button id="showRev">GDP revisions</button
+      ><button id="showLedger">Receipt ledger</button>
+    </nav>
+    <section id="revision" hidden>
+      <div class="intro">
+        <div>
+          <div class="eyebrow">China · 2024 annual GDP / Historical replay</div>
+          <h1>A ¥101.8 billion revision</h1>
+          <p>
+            Would your agent have made the same call in January and December?
+            Pick a reporting date.
+          </p>
+        </div>
+        <div class="cost">
+          <b>0.08 test USDC</b>
+          <p>3 checks · 2 paid releases</p>
+        </div>
+      </div>
+      <div id="moments" aria-label="As of the end of each day in China">
+        <button>
+          <small>18 Jan 2025</small><b>First release</b><span>0.04 USDC</span>
+        </button>
+        <button>
+          <small>30 Jun 2025</small><b>Reuse receipt</b><span>0.00 USDC</span>
+        </button>
+        <button>
+          <small>26 Dec 2025</small><b>Final release</b><span>0.04 USDC</span>
+        </button>
+      </div>
+      <div class="revgrid">
+        <div class="panel" aria-live="polite">
+          <div class="eyebrow" id="revTag"></div>
+          <div class="stat">
+            <span id="revGDP"></span> <small>trillion CNY</small>
+          </div>
+          <p id="revDesc"></p>
+          <div id="revLinks">
+            <a id="revSource" target="_blank" rel="noopener">NBS release ↗</a
+            ><a id="revTx" target="_blank" rel="noopener"></a>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Agent rule</h2>
+          <p>
+            Flag annual GDP at or above <label for="gate" id="limit"></label>.
+          </p>
+          <input
+            id="gate"
+            type="range"
+            min="1347800"
+            max="1349400"
+            value="1348500"
+            step="1"
+            aria-label="Threshold in 100 million yuan"
+          />
+          <div class="axis">
+            <small>¥134.78 tn</small><small>¥134.94 tn</small>
+          </div>
+          <output id="revRule" aria-live="polite"></output>
+          <p id="revDelta"></p>
+        </div>
+      </div>
+      <div class="panel" id="revProof">
+        <div class="axis">
+          <h2>Two receipts, one Stellar memo</h2>
+          <a id="revAnchor" target="_blank" rel="noopener"></a>
+        </div>
+        <p>
+          Both seller-signed receipts are bound to this digest. Change one digit
+          in a copy and check the result.
+        </p>
+        <code id="revHash"></code>
+        <div class="revActions">
+          <button id="editRev">Change one digit</button
+          ><button id="checkRev">Check Horizon ↗</button
+          ><button id="saveRev">Export original JSON ↓</button
+          ><span id="revStatus" role="status"></span>
+        </div>
+      </div>
+      <div class="foot">
+        <span
+          >Dates show public availability in China. Payments occurred later on
+          Stellar testnet. The slider illustrates a hypothetical rule.</span
+        >
+      </div>
+    </section>
+    <div id="oldLedger">
+      <div class="title">
+        <div>
+          <h1>Receipt ledger</h1>
+          <p id="caption">Checking receipts…</p>
+        </div>
+        <div class="tools">
+          <span class="state muted" id="live">Connecting</span
+          ><button id="download">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg
+            >Export JSON
+          </button>
+        </div>
+      </div>
+      <div id="cards" class="cards"></div>
+      <div class="panel">
+        <div class="row">
+          <h2>Query activity</h2>
+          <div class="tabs" id="filters">
+            <button aria-pressed="true">All</button><button>Paid</button
+            ><button>Rejected</button><button>Pending</button>
+          </div>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Time · UTC</th>
+                <th>Endpoint</th>
+                <th>Paid · USDC</th>
+                <th>Transaction ↗</th>
+                <th>Data hash</th>
+                <th>Source</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p id="empty" hidden>No matching receipts.</p>
+      </div>
+      <div class="panel" id="inspector" hidden>
+        <div class="row">
+          <div class="pair">
+            <h2>Receipt inspector</h2>
+            <code id="path" class="muted"></code>
+          </div>
+          <button id="save">Save proof ↓</button>
+        </div>
+        <div class="details" id="details"></div>
+      </div>
+      <div class="foot">
+        <span>VeriMeter / x402 v2</span><span class="grow"></span
+        ><span id="note"></span>
+      </div>
+    </div>
+  </main>
+  <script id="archive" type="application/json">
+    null
+  </script>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const esc = (v) =>
+      String(v ?? "").replace(
+        /[&<>"']/g,
+        (c) =>
+          ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;",
+          })[c],
+      );
+    const truncate = (s) => (s ? s.slice(0, 6) + "…" + s.slice(-5) : "—");
+    const units = (s) => {
+      const [a, b = ""] = s.split(".");
+      return BigInt(a + b.padEnd(7, "0"));
+    };
+    function money(n) {
+      return (
+        String(n / 10000000n) +
+        "." +
+        String(n % 10000000n)
+          .padStart(7, "0")
+          .replace(/0{1,5}$/, "")
+          .padEnd(2, "0")
+      );
+    }
+    function age(t) {
+      const s = Math.floor((Date.now() - Date.parse(t)) / 1000);
+      if (s < 0) return "Recorded";
+      return s < 60
+        ? s + "s ago"
+        : s < 3600
+          ? Math.floor(s / 60) + "m ago"
+          : s < 86400
+            ? Math.floor(s / 3600) + "h ago"
+            : Math.floor(s / 86400) + "d ago";
+    }
+    let packet = { rows: [] },
+      selected,
+      filter = "all",
+      version = "";
+    const icon = (d) =>
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="' +
+      d +
+      '"/></svg>';
+    function card(name, value, sub, d, cls = "") {
+      return (
+        '<section class="card"><div class="row">' +
+        name +
+        icon(d) +
+        '</div><div class="num ' +
+        cls +
+        '">' +
+        value +
+        "</div><small>" +
+        esc(sub) +
+        "</small></section>"
+      );
+    }
+    function summary() {
+      const paid = packet.rows.filter((r) => r.status === "paid"),
+        n = BigInt(paid.length),
+        passed = paid.filter((r) => r.hash_verified).length;
+      const total = paid.reduce((s, r) => s + units(r.price_usdc), 0n);
+      const unit = "<small>USDC</small>";
+      const count = (s) => packet.rows.filter((r) => r.status === s).length;
+      $("top").textContent = money(total) + " USDC paid";
+      $("cards").innerHTML =
+        card(
+          "Total queries",
+          packet.rows.length,
+          paid.length +
+            " paid · " +
+            count("rejected") +
+            " rejected" +
+            (count("pending") ? " · " + count("pending") + " pending" : ""),
+          "M3 5h18M3 12h18M3 19h18",
+        ) +
+        card(
+          "Total spent",
+          money(total) + unit,
+          packet.budget
+            ? packet.budget.remaining + " USDC left today"
+            : "Across settled queries",
+          "M4 6h15a2 2 0 0 1 2 2v11H5a2 2 0 0 1-2-2V6l14-3v3m4 5h-6v4h6",
+          "money",
+        ) +
+        card(
+          "Hash pass rate",
+          n ? Math.round((100 * passed) / paid.length) + "%" : "—",
+          passed + " of " + paid.length + " receipts verified",
+          "M12 2l8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5z M8 12l3 3 5-6",
+          n && passed < paid.length ? "bad" : "",
+        ) +
+        card(
+          "Average price",
+          (n ? money((total + n / 2n) / n) : "—") + unit,
+          "Per paid query",
+          "M3 17l6-7 5 4 7-10M15 4h6v6",
+        );
+    }
+    function draw() {
+      const rows = packet.rows.filter(
+        (r) => filter === "all" || r.status === filter,
+      );
+      if (!rows.some((r) => r.id === selected))
+        selected = (
+          rows.find(
+            (r) => r.proof?.envelope?.data?.series && r.hash_verified,
+          ) || rows[0]
+        )?.id;
+      $("empty").hidden = !!rows.length;
+      $("rows").innerHTML = rows
+        .map((r, i) => {
+          const good = r.status === "paid" && r.hash_verified;
+          const tx = /^[0-9a-f]{64}$/.test(r.tx_hash)
+            ? '<a class="mono" href="https://stellar.expert/explorer/testnet/tx/' +
+              r.tx_hash +
+              '" title="' +
+              r.tx_hash +
+              '" target="_blank" rel="noopener">' +
+              truncate(r.tx_hash) +
+              " ↗</a>"
+            : "—";
+          const label = good
+            ? "Paid"
+            : r.status === "pending"
+              ? "Pending"
+              : r.status === "rejected"
+                ? "Rejected"
+                : "Review";
+          return (
+            '<tr class="' +
+            (r.id === selected ? "selected" : "") +
+            '"><td>' +
+            age(r.ts) +
+            '<time title="' +
+            esc(r.ts) +
+            '">' +
+            esc(r.ts.slice(0, 19)) +
+            "Z</time></td><td><button>" +
+            esc(r.endpoint) +
+            '</button></td><td class="mono ' +
+            (r.status === "paid" ? "good" : "muted") +
+            '" title="Quoted ' +
+            esc(r.price_usdc) +
+            ' USDC">' +
+            (r.status === "paid" ? esc(r.price_usdc) : "—") +
+            "</td><td>" +
+            tx +
+            '</td><td class="mono muted" title="' +
+            esc(r.data_hash) +
+            '">' +
+            esc(truncate(r.data_hash?.slice(7))) +
+            "</td><td>" +
+            esc(r.source_name || "—") +
+            '</td><td><span class="state ' +
+            (good ? "good" : r.status === "pending" ? "muted" : "bad") +
+            '">' +
+            label +
+            "</span></td></tr>"
+          );
+        })
+        .join("");
+      [...$("rows").children].forEach(
+        (tr, i) =>
+          (tr.onclick = (e) => {
+            if (e.target.closest("a")) return;
+            selected = rows[i].id;
+            document
+              .querySelectorAll("tbody tr")
+              .forEach((t) => t.classList.toggle("selected", t === tr));
+            inspect(rows[i]);
+          }),
+      );
+      inspect(rows.find((r) => r.id === selected));
+    }
+    function canonical(x) {
+      if (Array.isArray(x)) return "[" + x.map(canonical).join(",") + "]";
+      if (x && typeof x === "object")
+        return (
+          "{" +
+          Object.keys(x)
+            .sort()
+            .map((k) => JSON.stringify(k) + ":" + canonical(x[k]))
+            .join(",") +
+          "}"
+        );
+      return JSON.stringify(x);
+    }
+    async function hash(x) {
+      const bytes = await crypto.subtle.digest(
+        "SHA-256",
+        new TextEncoder().encode(canonical(x)),
+      );
+      return (
+        "sha256:" +
+        Array.from(new Uint8Array(bytes), (x) =>
+          x.toString(16).padStart(2, "0"),
+        ).join("")
+      );
+    }
+    function inspect(r) {
+      $("inspector").hidden = !r;
+      if (!r) return;
+      $("path").textContent = r.endpoint;
+      $("save").hidden = !r.proof;
+      $("save").onclick = () =>
+        save(r.proof, "proof-" + r.tx_hash.slice(0, 10) + ".json");
+      const query = esc(new URLSearchParams(r.params).toString());
+      if (!r.proof || !r.hash_verified) {
+        $("details").innerHTML =
+          "<section><h2>" +
+          esc(r.reason || "Awaiting settlement") +
+          "</h2><code>" +
+          query +
+          "</code><p>Quoted " +
+          esc(r.price_usdc) +
+          " USDC · " +
+          esc(r.ts) +
+          "</p></section><section><p>" +
+          esc(
+            r.status === "paid"
+              ? "Payment recorded. Data quarantined."
+              : r.status === "pending"
+                ? "Budget reserved. Reconcile before retrying."
+                : r.reason === "Daily budget exceeded"
+                  ? "The policy stopped the request before signing. No transaction was submitted."
+                  : "No confirmed payment.",
+          ) +
+          "</p></section>";
+        return;
+      }
+      const p = r.proof.envelope.provenance,
+        d = r.proof.envelope.data;
+      const series = d.series;
+      const v = series ? series.at(-1).value : d.value;
+      let visual = "";
+      if (series?.length > 1) {
+        const points = series.map((x) => BigInt(x.value.replace(".", "")));
+        const lo = points.reduce((a, b) => (a < b ? a : b)),
+          hi = points.reduce((a, b) => (a > b ? a : b));
+        const line = points
+          .map(
+            (x, i) =>
+              Math.round((i * 500) / (points.length - 1)) +
+              "," +
+              (70n - (60n * (x - lo)) / (hi - lo || 1n)),
+          )
+          .join(" ");
+        visual =
+          '<svg id="chart" aria-label="FX trend for the selected observations" viewBox="0 0 500 80" preserveAspectRatio="none"><path stroke="#2b3341" d="M0 10H500 M0 40H500 M0 70H500" stroke-dasharray="3 4"/><polyline points="' +
+          line +
+          '" fill="none" stroke="#9899ff" stroke-width="2.3" vector-effect="non-scaling-stroke"/></svg><div class="row"><small>' +
+          esc(series[0].date) +
+          '</small><div class="grow"></div><small>' +
+          esc(series.at(-1).date) +
+          "</small></div>";
+      }
+      const source = /^https:\/\//.test(p.source_url)
+        ? '<a href="' +
+          esc(p.source_url) +
+          '" target="_blank" rel="noopener">' +
+          esc(p.source_name) +
+          " ↗</a>"
+        : "Unknown source";
+      $("details").innerHTML =
+        '<section><div class="kicker">' +
+        esc(
+          series
+            ? "USD / CNY · " + series.length + " observations"
+            : d.quarter
+              ? "China GDP · " + d.quarter
+              : d.year
+                ? "China GDP · " + d.year + " · " + d.release
+                : "USD / CNY · " + d.date,
+        ) +
+        '</div><div class="measure">' +
+        esc(v) +
+        " <small>" +
+        esc(d.unit) +
+        "</small></div>" +
+        visual +
+        (d.real_yoy_pct
+          ? "<b>" +
+            esc(d.real_yoy_pct) +
+            "% real growth YoY</b><p>" +
+            esc(
+              d.calibre_note ||
+                "Annual GDP at current prices. Growth at constant prices.",
+            ) +
+            "</p>"
+          : "") +
+        "<p>" +
+        source +
+        " · " +
+        esc(p.as_of) +
+        "</p><p>" +
+        esc(p.method) +
+        "</p><details><summary>View response &amp; payment details</summary><pre>" +
+        esc(JSON.stringify(r.proof, null, 2)) +
+        '</pre></details></section><section><div class="kicker">SHA-256 · Data hash</div><code>' +
+        esc(r.data_hash) +
+        "</code><h2>Check the data</h2><p>Change the " +
+        (series ? "last observation" : "value") +
+        ' and recompute the hash in this browser. The receipt stays unchanged.</p><form id="check" class="row"><input aria-label="Test value" id="value" maxlength="36" value="' +
+        esc(v) +
+        '"><button>Verify hash</button><button type="button" class="reset" id="reset">Reset</button></form><span id="result" role="status"></span><details><summary>View signed commitment</summary><code>' +
+        esc(r.proof.commitment) +
+        "</code><small>Seller</small><code>" +
+        esc(r.payee) +
+        "</code><small>Query</small><code>" +
+        query +
+        "</code></details></section>";
+      async function recompute(e) {
+        e?.preventDefault();
+        const out = $("result"),
+          copy = structuredClone(d);
+        (copy.series ? copy.series.at(-1) : copy).value = $("value").value;
+        const ok = (await hash(copy)) === r.data_hash;
+        out.className = "state " + (ok ? "good" : "bad");
+        out.textContent = ok
+          ? "Matches the recorded hash"
+          : "Mismatch detected · data changed";
+      }
+      $("check").onsubmit = recompute;
+      $("reset").onclick = () => {
+        $("value").value = v;
+        recompute();
+      };
+      $("value").oninput = () => {
+        $("result").textContent = "";
+        $("result").className = "";
+      };
+      recompute();
+    }
+    function save(data, name) {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(
+        new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }),
+      );
+      a.download = name;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }
+    $("download").onclick = () =>
+      save(
+        { network: "stellar:testnet", rows: packet.rows },
+        "verimeter-receipts.json",
+      );
+    $("filters").onclick = (e) => {
+      if (!e.target.matches("button")) return;
+      filter = e.target.textContent.toLowerCase();
+      for (const b of $("filters").children)
+        b.setAttribute("aria-pressed", String(b === e.target));
+      draw();
+    };
+    function setupRevision(r) {
+      const tabs = (show) => {
+        $("oldLedger").hidden = show;
+        $("top").hidden = show;
+        $("revision").hidden = !show;
+        $("showRev").setAttribute("aria-pressed", String(show));
+        $("showLedger").setAttribute("aria-pressed", String(!show));
+      };
+      $("mode").hidden = false;
+      $("showRev").onclick = () => tabs(true);
+      $("showLedger").onclick = () => tabs(false);
+      tabs(true);
+      const proofs = r.bundle.proofs,
+        values = proofs.map((p) => Number(p.envelope.data.value));
+      const txLink = "https://stellar.expert/explorer/testnet/tx/";
+      let step = 2;
+      function render() {
+        const i = Number(step === 2),
+          p = proofs[i],
+          g = Number($("gate").value);
+        Array.from($("moments").children).forEach((btn, j) =>
+          btn.setAttribute("aria-pressed", String(j === step)),
+        );
+        $("revTag").textContent =
+          ["Initial estimate", "January receipt reused", "Final verification"][
+            step
+          ] +
+          " · " +
+          p.envelope.data.real_yoy_pct +
+          "% real growth";
+        $("revGDP").textContent = (values[i] / 10000).toFixed(4);
+        $("revDesc").textContent = [
+          "The first figure available to the agent.",
+          "Same release and signed quote. No new payment.",
+          "Down ¥101.8 billion. Real growth stayed at 5.0%.",
+        ][step];
+        $("revSource").href = p.envelope.provenance.source_url;
+        $("revTx").href = txLink + p.tx_hash;
+        $("revTx").textContent = "Payment " + truncate(p.tx_hash) + " ↗";
+        $("limit").textContent = "¥" + (g / 10000).toFixed(4) + " trillion";
+        $("revRule").textContent =
+          (values[i] >= g ? "Flag raised" : "No flag") +
+          " · " +
+          (Math.abs(values[i] - g) / 10).toFixed(1) +
+          " bn CNY " +
+          (values[i] === g
+            ? "from threshold"
+            : values[i] > g
+              ? "above"
+              : "below");
+        $("revDelta").textContent =
+          step === 2
+            ? values[0] >= g !== values[1] >= g
+              ? "The revision reversed the January decision."
+              : "Both releases give the same decision."
+            : "Select December to compare with January.";
+      }
+      Array.from($("moments").children).forEach(
+        (btn, j) =>
+          (btn.onclick = () => {
+            step = j;
+            render();
+          }),
+      );
+      $("gate").oninput = render;
+      render();
+      $("revAnchor").href = txLink + r.anchor.hash;
+      $("revAnchor").textContent =
+        "Ledger " + r.anchor.ledger + " · " + truncate(r.anchor.hash) + " ↗";
+      $("saveRev").onclick = () => save(r, "revision.json");
+      let edit = false,
+        run = 0;
+      async function inspect(online) {
+        const id = ++run,
+          copy = JSON.parse(JSON.stringify(r.bundle)),
+          status = $("revStatus");
+        const data = copy.proofs[0].envelope.data,
+          original = data.value;
+        if (edit) data.value = String(Number(original) + 1);
+        $("editRev").textContent = edit
+          ? "Restore original"
+          : "Change one digit";
+        status.className = "state muted";
+        status.textContent = online ? "Reading Stellar testnet…" : "Checking…";
+        try {
+          const digest = await hash(copy);
+          if (id !== run) return;
+          $("revHash").textContent =
+            (edit ? original + " → " + data.value + " · " : "") + digest;
+          let expected = r.memo;
+          if (online && location.protocol !== "file:") {
+            const result = await fetch("/api/revision/check", {
+              signal: AbortSignal.timeout(35000),
+              cache: "no-store",
+            });
+            if (!result.ok) throw Error();
+            expected = (await result.json()).digest;
+          } else if (online) {
+            const response = await fetch(
+              "https://horizon-testnet.stellar.org/transactions/" +
+                r.anchor.hash,
+              { signal: AbortSignal.timeout(15000), redirect: "error" },
+            );
+            if (!response.ok) throw Error();
+            const tx = await response.json();
+            if (
+              tx.hash !== r.anchor.hash ||
+              !tx.successful ||
+              tx.memo_type !== "hash" ||
+              tx.source_account !== proofs[0].payee
+            )
+              throw Error();
+            expected =
+              "sha256:" +
+              Array.from(atob(tx.memo), (x) =>
+                x.charCodeAt(0).toString(16).padStart(2, "0"),
+              ).join("");
+          }
+          if (id !== run) return;
+          const ok = digest === expected;
+          status.className = "state " + (ok ? "good" : "bad");
+          status.textContent =
+            (online ? "Horizon memo" : "Saved digest") +
+            (ok ? " matches" : " mismatch");
+        } catch {
+          if (id === run) {
+            status.className = "state muted";
+            status.textContent = online
+              ? "Unconfirmed · try npm run review or CLI audit"
+              : "Open in a browser with Web Crypto";
+          }
+        }
+      }
+      $("editRev").onclick = () => {
+        edit = !edit;
+        inspect(false);
+      };
+      $("checkRev").onclick = () => inspect(true);
+      inspect(false);
+    }
+    async function refresh() {
+      try {
+        let data = JSON.parse($("archive").textContent);
+        if (data) {
+          document.querySelector('a[href="/catalog"]').hidden = true;
+        } else {
+          const response = await fetch("/api/receipts", { cache: "no-store" });
+          if (!response.ok) throw Error();
+          data = await response.json();
+        }
+        $("live").textContent = data.archive ? "Recorded run" : "Live · local";
+        $("live").className = "state " + (data.archive ? "muted" : "good");
+        const current = JSON.stringify(data);
+        if (version !== current) {
+          packet = data;
+          $("caption").textContent = data.archive
+            ? "Inspect a recorded Stellar testnet run from " +
+              data.rows[0].ts.slice(0, 10) +
+              "."
+            : "Review agent payments, source data and budget decisions.";
+          $("note").textContent = data.archive
+            ? "Archived transfers · Read only"
+            : "UTC budget · " + data.budget.cap + " USDC daily cap";
+          summary();
+          draw();
+          if (data.revision) setupRevision(data.revision);
+          version = current;
+        }
+      } catch {
+        $("live").textContent = "Offline";
+        $("live").className = "state bad";
+      }
+      if (!packet.archive) setTimeout(refresh, 5000);
+    }
+    refresh();
+  </script>
+</html>
