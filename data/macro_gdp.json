@@ -1,0 +1,15 @@
+[
+  {
+    "region": "CN",
+    "quarter": "2025Q4",
+    "value": "387911",
+    "unit": "100 million CNY",
+    "real_yoy_pct": "4.5",
+    "calibre_note": "Standalone quarter, preliminary release. Nominal GDP at current prices. Growth at constant prices relative to 2024 Q4. Not annualized.",
+    "source_name": "NBS China · Table 1",
+    "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202601/t20260120_1962349.html",
+    "as_of": "2026-01-20T09:30:00+08:00",
+    "method": "Preliminary national accounts. Read the Q4 GDP row, excluding the adjacent full-year columns.",
+    "sample": false
+  }
+]

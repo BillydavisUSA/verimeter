@@ -1,0 +1,28 @@
+[
+  {
+    "region": "CN",
+    "year": "2024",
+    "release": "preliminary",
+    "as_of": "2025-01-18T09:30:00+08:00",
+    "source_name": "NBS China · Preliminary GDP",
+    "source_url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250118_1958363.html",
+    "value": "1349084",
+    "unit": "100 million CNY",
+    "real_yoy_pct": "5.0",
+    "method": "Table 1, annual columns. Current-price GDP and constant-price annual growth, preliminary estimate.",
+    "sample": false
+  },
+  {
+    "region": "CN",
+    "year": "2024",
+    "release": "final",
+    "as_of": "2025-12-26T09:30:00+08:00",
+    "source_name": "NBS China · Final GDP",
+    "source_url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962144.html",
+    "value": "1348066",
+    "unit": "100 million CNY",
+    "real_yoy_pct": "5.0",
+    "method": "Annual final verification. Current-price GDP and constant-price annual growth for the same reference year.",
+    "sample": false
+  }
+]

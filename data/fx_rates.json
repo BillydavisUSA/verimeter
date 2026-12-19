@@ -1,0 +1,2693 @@
+[
+  {
+    "value": "7.1200",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1200",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1200",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1200",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1200",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1200",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1275",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1340",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1384",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1262",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1230",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1264",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1195",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1218",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1257",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1221",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1211",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1102",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0988",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0980",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1097",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1169",
+    "unit": "CNY per USD",
+    "as_of": "2025-10-31",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1222",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1295",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1260",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1195",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1219",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1193",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1120",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0950",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0992",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1075",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1074",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1106",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1098",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1066",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.1020",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0845",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0758",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0751",
+    "unit": "CNY per USD",
+    "as_of": "2025-11-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0717",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0700",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0636",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0714",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0696",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0710",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0633",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0640",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0579",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0548",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0470",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0417",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0431",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0404",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0409",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0367",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0280",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0142",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0063",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "7.0056",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9961",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9931",
+    "unit": "CNY per USD",
+    "as_of": "2025-12-31",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9877",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9880",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9834",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9965",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9835",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9772",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9731",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9775",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9730",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9660",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9681",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9599",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9637",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9700",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9631",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9542",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9545",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9462",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9480",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9510",
+    "unit": "CNY per USD",
+    "as_of": "2026-01-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9463",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9377",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9415",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9378",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9388",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9200",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9106",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9125",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9010",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9080",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9031",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9031",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9031",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9031",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9031",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8830",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8692",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8409",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8579",
+    "unit": "CNY per USD",
+    "as_of": "2026-02-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8821",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8996",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8969",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8912",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8965",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9066",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8766",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8655",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8689",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8961",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8955",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8863",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8726",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8998",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8857",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8807",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8918",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9011",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9107",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9116",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.9119",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8980",
+    "unit": "CNY per USD",
+    "as_of": "2026-03-31",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8720",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8856",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8824",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8778",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8567",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8287",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8314",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8278",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8303",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8157",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8180",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8208",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8170",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8172",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8208",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8275",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8260",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8359",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8228",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8374",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8375",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8273",
+    "unit": "CNY per USD",
+    "as_of": "2026-04-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8276",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8300",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8276",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8110",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8014",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8005",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7948",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7920",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7908",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7851",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8092",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8000",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8145",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8005",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8025",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7945",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7860",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7788",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7796",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7662",
+    "unit": "CNY per USD",
+    "as_of": "2026-05-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7650",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7622",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7692",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7735",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7655",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7832",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7722",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7745",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7756",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7626",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7570",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7562",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7577",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7686",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7745",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7900",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8106",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7976",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7980",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7936",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7851",
+    "unit": "CNY per USD",
+    "as_of": "2026-06-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7942",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7886",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7958",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7934",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.8025",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7921",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7766",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7795",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7700",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7682",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7726",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7760",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7668",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7656",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7725",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7701",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7719",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7657",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7710",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7661",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7550",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7509",
+    "unit": "CNY per USD",
+    "as_of": "2026-07-31",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7563",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7532",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7483",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7488",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7474",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7452",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7450",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7433",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7428",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7412",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7399",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7430",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7295",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7225",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7210",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7219",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7203",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7225",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7198",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7260",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7197",
+    "unit": "CNY per USD",
+    "as_of": "2026-08-31",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7202",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7190",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7181",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7108",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7105",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7059",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7061",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7080",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7082",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7112",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7060",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7074",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6975",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6947",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6996",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7111",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7128",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7110",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7103",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7030",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7045",
+    "unit": "CNY per USD",
+    "as_of": "2026-09-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7038",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7038",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7038",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7038",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7038",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.7021",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6920",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6937",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6926",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-14",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6909",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-15",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6861",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6806",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6779",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6758",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-21",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6745",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-22",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6702",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6700",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-26",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6660",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6662",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-28",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6604",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-29",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6538",
+    "unit": "CNY per USD",
+    "as_of": "2026-10-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6480",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6701",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6731",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6680",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-05",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6760",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-06",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6727",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6703",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6704",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-12",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6710",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-13",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6642",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-16",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6659",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-17",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6676",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-18",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6665",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-19",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6770",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-20",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6643",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-23",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6640",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-24",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6752",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-25",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6542",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-27",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6522",
+    "unit": "CNY per USD",
+    "as_of": "2026-11-30",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6633",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-01",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6606",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-02",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6600",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-03",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6701",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-04",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6661",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-07",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6743",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-08",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6739",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-09",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6781",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-10",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  },
+  {
+    "value": "6.6808",
+    "unit": "CNY per USD",
+    "as_of": "2026-12-11",
+    "source_name": "Federal Reserve · H.10",
+    "source_url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "method": "H.10 spot rate, Chinese yuan per US dollar. Observation date, no interpolation. Snapshot released 2026-12-14.",
+    "sample": false
+  }
+]
