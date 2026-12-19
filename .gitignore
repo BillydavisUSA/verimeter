@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.db*
+*.sqlite*
+*.jsonl
+*.log
+exports/
+.DS_Store
+receipts.csv
+receipts.json
+proof.json
