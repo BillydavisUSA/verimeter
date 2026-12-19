@@ -1,0 +1,45 @@
+{
+  "name": "verimeter",
+  "version": "2.0.0",
+  "description": "Buy and independently audit individual statistical observations on Stellar testnet.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test test/*.test.ts",
+    "start": "node --import tsx src/server/start.ts",
+    "agent": "node --import tsx src/agent/cli.ts",
+    "setup:testnet": "node --import tsx src/scripts/setup.ts",
+    "demo": "node --import tsx src/scripts/demo.ts",
+    "audit": "node --import tsx src/scripts/audit.ts",
+    "review": "node --import tsx src/scripts/review.ts",
+    "sources": "node --import tsx src/scripts/sources.ts",
+    "brief": "node --import tsx src/scripts/brief.ts",
+    "snapshot": "node --import tsx src/scripts/snapshot.ts",
+    "demo:revision": "node --import tsx src/scripts/revision.ts"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.5.0",
+    "@x402/core": "2.34.0",
+    "@x402/express": "2.34.0",
+    "@x402/extensions": "2.34.0",
+    "@x402/fetch": "2.34.0",
+    "@x402/stellar": "2.34.0",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "on-headers": "1.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "22.20.8",
+    "@types/on-headers": "1.0.4",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

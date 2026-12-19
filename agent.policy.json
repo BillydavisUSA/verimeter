@@ -1,0 +1,21 @@
+{
+  "max_per_call_usdc": "0.10",
+  "daily_cap_usdc": "1.00",
+  "allowed_endpoints": [
+    "/v1/fx/rate",
+    "/v1/fx/history",
+    "/v1/macro/gdp",
+    "/v1/macro/vintage"
+  ],
+  "allowed_assets": [
+    "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA"
+  ],
+  "allowed_networks": ["stellar:testnet"],
+  "require_provenance": true,
+  "price_caps_usdc": {
+    "/v1/fx/rate": "0.01",
+    "/v1/fx/history": "0.05",
+    "/v1/macro/gdp": "0.10",
+    "/v1/macro/vintage": "0.04"
+  }
+}
